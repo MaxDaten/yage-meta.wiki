@@ -1,0 +1,1 @@
+![yage engine with ambient occlusion](https://cloud.githubusercontent.com/assets/1087418/6622803/3cdc12be-c8df-11e4-8b41-88eeb2b353a4.png)
